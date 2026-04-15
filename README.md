@@ -1,4 +1,4 @@
-# Multi-Agent Market Intelligence System (Startup Agent)
+# Multi Agent Market Intelligence System (Startup Agent)
 
 This project leverages the CrewAI framework to orchestrate a team of specialized AI agents that evaluate and develop a startup idea comprehensively. By breaking down the process of market validation into discrete, highly specialized tasks, this system automates end-to-end research, competitive landscaping, and business strategy formulation.
 
