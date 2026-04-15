@@ -1,0 +1,28 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Project specifics
+Reports/
+knowledge/
+*.md.bak
+
+# UV lock
+# uv.lock (we might want to keep the lock file, actually, let's not ignore it. Usually uv.lock is committed)
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db

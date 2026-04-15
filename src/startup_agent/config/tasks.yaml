@@ -1,0 +1,48 @@
+Market_task:
+  description: >
+    Conduct a thorough research about {topic}
+    Make sure you find any interesting and relevant information given
+    the current year is {current_year}.
+  expected_output: >
+   detailed markdown report outlining market viability, specific industry gaps, and current/future growth trends.
+  agent: Market_Research
+
+Competitor_task:
+  description: >
+    Conduct a thorough research about {topic}
+    Make sure you find any interesting and relevant information given
+    the current year is {current_year}.
+  expected_output: >
+    detailed markdown report identifying key competitors, analyzing their strengths and weaknesses, and assessing their market positioning.
+  agent: Competitor_Research
+  context: [Market_task]
+
+Customer_task:
+  description: >
+    Conduct a thorough research about {topic}
+    Make sure you find any interesting and relevant information given
+    the current year is {current_year}.
+  expected_output: >
+    detailed markdown report defining target customer segments, their core needs, and unmet pain points.
+  agent: Customer_Research
+  context: [Market_task, Competitor_task]
+
+Product_task:
+  description: >
+    Conduct a thorough research about {topic}
+    Make sure you find any interesting and relevant information given
+    the current year is {current_year}.
+  expected_output: >
+    detailed markdown report defining core product strategy, key features, and unique value proposition.
+  agent: Product_Research
+  context: [Market_task, Competitor_task, Customer_task]
+
+Business_task:
+  description: >
+    Conduct a thorough research about {topic}
+    Make sure you find any interesting and relevant information given
+    the current year is {current_year}.
+  expected_output: >
+    detailed markdown report outlining sustainable business model, revenue streams, and monetization strategy.
+  agent: Business_Research
+  context: [Market_task, Competitor_task, Customer_task, Product_task]
